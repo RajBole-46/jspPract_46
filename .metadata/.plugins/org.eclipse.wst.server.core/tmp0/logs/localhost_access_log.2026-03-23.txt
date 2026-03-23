@@ -1,0 +1,6 @@
+127.0.0.1 - - [23/Mar/2026:17:18:46 +0530] "GET / HTTP/1.1" 404 752
+0:0:0:0:0:0:0:1 - - [23/Mar/2026:17:18:47 +0530] "GET /JSPCookiesDemo/ HTTP/1.1" 200 255
+0:0:0:0:0:0:0:1 - - [23/Mar/2026:17:18:47 +0530] "GET /favicon.ico HTTP/1.1" 404 763
+0:0:0:0:0:0:0:1 - - [23/Mar/2026:17:19:08 +0530] "GET /JSPCookiesDemo/CookiesDemo.jsp?usernm=raj HTTP/1.1" 200 320
+0:0:0:0:0:0:0:1 - - [23/Mar/2026:17:19:09 +0530] "GET /JSPCookiesDemo/CookiesDemo.jsp HTTP/1.1" 200 321
+0:0:0:0:0:0:0:1 - - [23/Mar/2026:17:19:10 +0530] "GET /JSPCookiesDemo/CookiesDemo.jsp HTTP/1.1" 200 321

@@ -1,0 +1,3 @@
+INDEX VERSION 1.134
+D:\jsp46\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\4149612845.index
+\JSPCookiesDemo\src\main\java
